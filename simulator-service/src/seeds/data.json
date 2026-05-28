@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Bogota",
+    "population": 8000000,
+    "water_capacity": 500000.0,
+    "current_usage": 450000.0
+  },
+  {
+    "name": "Medellin",
+    "population": 2500000,
+    "water_capacity": 200000.0,
+    "current_usage": 150000.0
+  }
+]
